@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #ffe6f2, #ffd6f6, #ffc6f9);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.container {
+  background: #fffafc;
+  padding: 30px;
+  border-radius: 25px;
+  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.4);
+  width: 380px;
+  text-align: center;
+  border: 2px solid #ffcce5;
+}
+
+h1 {
+  color: #ff69b4;
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.input-area {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input[type="text"] {
+  width: 65%;
+  padding: 10px;
+  border: 2px solid #ffb6c1;
+  border-radius: 12px;
+  outline: none;
+  background-color: #fff0f5;
+  font-size: 14px;
+  color: #333;
+}
+
+button {
+  padding: 10px 15px;
+  background: #ff9ecd;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff80bf;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  background: #ffeaf5;
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+  box-shadow: 0 2px 6px rgba(255, 192, 203, 0.4);
+}
+
+li.completed {
+  text-decoration: line-through;
+  background: #e6ffe6;
+  color: #2e7d32;
+  box-shadow: 0 2px 6px rgba(46, 125, 50, 0.2);
+}
+
+.btn-group {
+  display: flex;
+  gap: 6px;
+}
+
+.delete-btn, .edit-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+/* Emoticon kawaii */
+.delete-btn::after {
+  content: "🍓"; /* ikon hapus */
+}
+
+.edit-btn::after {
+  content: "🎀"; /* ikon edit */
+}
+
+.delete-btn:hover, .edit-btn:hover {
+  transform: scale(1.2);
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Popup lucu */
+.popup {
+  position: fixed;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffb6c1;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 5px 15px rgba(255, 105, 180, 0.4);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: 999;
+}
+
+.popup.show {
+  opacity: 1;
+}
